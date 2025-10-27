@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contador de Caracteres (Máx. 50)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrapper">
+      <section class="card" role="region" aria-labelledby="titulo">
+        <h2 id="titulo">Contador de Caracteres (Máx. 50)</h2>
+
+        <label for="texto" class="sr-only">Digite seu texto</label>
+        <textarea id="texto" class="input" rows="7" placeholder="Digite seu texto aqui..."></textarea>
+
+        <div class="footer-row" aria-live="polite">
+          <span class="prefix">Caracteres:</span>
+          <span id="contador" class="count ok" data-limit="50">0</span>
+          <span class="limit-total">/ 50</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
